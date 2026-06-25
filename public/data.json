@@ -1,0 +1,66 @@
+[
+  {
+    "id": 1,
+    "name": "AI Writing Pro",
+    "badge": "Best Seller",
+    "price": 29,
+    "billing": "mo",
+    "description": "Generate high-quality content, blogs, and marketing copy in seconds with advanced AI.",
+    "features": [
+      "Unlimited AI generations",
+      "50+ writing templates",
+      "Grammar checker"
+    ],
+    "icon": "📝"
+  },
+  {
+    "id": 2,
+    "name": "Design Templates Pack",
+    "badge": "Popular",
+    "price": 49,
+    "billing": "One-Time",
+    "description": "2000+ premium templates for social media, presentations, and marketing materials.",
+    "features": ["2000+ templates", "Monthly updates", "Commercial license"],
+    "icon": "🎨"
+  },
+  {
+    "id": 3,
+    "name": "Premium Stock Assets",
+    "badge": "New",
+    "price": 19,
+    "billing": "mo",
+    "description": "Access millions of royalty-free photos, videos, and graphics for your projects.",
+    "features": ["10M+ assets", "Commercial use", "No attribution"],
+    "icon": "📷"
+  },
+  {
+    "id": 4,
+    "name": "Automation Toolkit",
+    "badge": "Popular",
+    "price": 79,
+    "billing": "mo",
+    "description": "Automate repetitive tasks and streamline your workflow with powerful tools.",
+    "features": ["50+ automations", "API access", "Custom workflows"],
+    "icon": "⚙️"
+  },
+  {
+    "id": 5,
+    "name": "Resume Builder Pro",
+    "badge": "New",
+    "price": 15,
+    "billing": "One-Time",
+    "description": "Create professional resumes and cover letters that land interviews.",
+    "features": ["100+ templates", "AI optimization", "Export to PDF"],
+    "icon": "📄"
+  },
+  {
+    "id": 6,
+    "name": "Social Media Content Kit",
+    "badge": "Best Seller",
+    "price": 39,
+    "billing": "mo",
+    "description": "Complete toolkit for creating engaging social media content across all platforms.",
+    "features": ["5000+ assets", "Scheduler included", "Analytics dashboard"],
+    "icon": "📱"
+  }
+]
